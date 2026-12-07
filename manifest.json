@@ -9,6 +9,14 @@
     "imageUrl": "https://raw.githubusercontent.com/Lootfullin/cowabunga-jellyfin-companion/main/assets/cowabunga-logo.jpg",
     "versions": [
       {
+        "version": "1.1.0.0",
+        "targetAbi": "12.0.0.0",
+        "timestamp": "2026-12-07T18:13:01.515522+00:00",
+        "changelog": "Add Cowabunga TV API v1 (/Cowabunga/Tv/v1) with snake_case contract, WebP-first cloud/Jellyfin artwork resolution, SMB/NFS direct path mappings, technical badge parsing, playback progress reporting and targeted library refresh.",
+        "checksum": "533d9aef98190fed51cdb02ef27dca3c",
+        "sourceUrl": "https://github.com/Lootfullin/cowabunga-jellyfin-companion/releases/download/v1.1.0/Cowabunga.Jellyfin.Companion_1.1.0_jellyfin-12.0.zip"
+      },
+      {
         "version": "1.0.19.0",
         "targetAbi": "12.0.0.0",
         "timestamp": "2026-11-17T06:31:39.195379+00:00",
