@@ -9,6 +9,14 @@
     "imageUrl": "https://raw.githubusercontent.com/Lootfullin/cowabunga-jellyfin-companion/main/assets/cowabunga-logo.jpg",
     "versions": [
       {
+        "version": "1.2.0.0",
+        "targetAbi": "12.0.0.0",
+        "timestamp": "2026-12-07T18:54:17.451234+00:00",
+        "changelog": "Add Jellyfin TV profiles discovery endpoint (/Cowabunga/Tv/v1/profiles) with user avatars, age-rating badges, and strict server-side parental control filtering across home, catalog, collections, search, and item cards.",
+        "checksum": "8d8084be83523a36df7f329b6b19ec5f",
+        "sourceUrl": "https://github.com/Lootfullin/cowabunga-jellyfin-companion/releases/download/v1.2.0/Cowabunga.Jellyfin.Companion_1.2.0_jellyfin-12.0.zip"
+      },
+      {
         "version": "1.1.0.0",
         "targetAbi": "12.0.0.0",
         "timestamp": "2026-12-07T18:13:01.515522+00:00",
