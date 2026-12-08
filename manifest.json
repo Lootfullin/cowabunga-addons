@@ -9,6 +9,14 @@
     "imageUrl": "https://raw.githubusercontent.com/Lootfullin/cowabunga-jellyfin-companion/main/assets/cowabunga-logo.jpg",
     "versions": [
       {
+        "version": "1.3.0.0",
+        "targetAbi": "12.0.0.0",
+        "timestamp": "2026-12-08T12:25:06.519564+00:00",
+        "changelog": "Add optional qBittorrent config sharing for Cowabunga TV (/Cowabunga/Tv/v1/qbit-config) with automatic client path mapping and strict kids-profile blocking.",
+        "checksum": "5795ab7db81547e02bc9c957500068c1",
+        "sourceUrl": "https://github.com/Lootfullin/cowabunga-jellyfin-companion/releases/download/v1.3.0/Cowabunga.Jellyfin.Companion_1.3.0_jellyfin-12.0.zip"
+      },
+      {
         "version": "1.2.0.0",
         "targetAbi": "12.0.0.0",
         "timestamp": "2026-12-07T18:54:17.451234+00:00",
