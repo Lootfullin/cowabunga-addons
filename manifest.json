@@ -9,6 +9,14 @@
     "imageUrl": "https://raw.githubusercontent.com/Lootfullin/cowabunga-jellyfin-companion/main/assets/cowabunga-logo.jpg",
     "versions": [
       {
+        "version": "1.5.0.0",
+        "targetAbi": "12.0.0.0",
+        "timestamp": "2026-12-08T15:08:49.902006+00:00",
+        "changelog": "Add en-US TMDB search fallback for non-English-origin movies and series named in English on disk, and add server-side year_asc, year_desc, title_desc, rating_asc, and recent_asc sorting in Cowabunga TV Catalog.",
+        "checksum": "ab6004da0ca79aedb3248e960347fe51",
+        "sourceUrl": "https://github.com/Lootfullin/cowabunga-jellyfin-companion/releases/download/v1.5.0/Cowabunga.Jellyfin.Companion_1.5.0_jellyfin-12.0.zip"
+      },
+      {
         "version": "1.4.0.0",
         "targetAbi": "12.0.0.0",
         "timestamp": "2026-12-08T14:05:49.026425+00:00",
