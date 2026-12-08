@@ -9,6 +9,14 @@
     "imageUrl": "https://raw.githubusercontent.com/Lootfullin/cowabunga-jellyfin-companion/main/assets/cowabunga-logo.jpg",
     "versions": [
       {
+        "version": "1.5.5.0",
+        "changelog": "Add authenticated qBittorrent HTTP range streaming endpoint (/Cowabunga/Tv/v1/qbit/stream) and raise TV RAM cache TTL to 30 minutes.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/Lootfullin/cowabunga-jellyfin-companion/releases/download/v1.5.5/Cowabunga.Jellyfin.Companion_1.5.5_jellyfin-12.0.zip",
+        "checksum": "cbe4bfc06d5858d390d1cb0f72563c7e",
+        "timestamp": "2026-12-08T17:45:42Z"
+      },
+      {
         "version": "1.5.4.0",
         "targetAbi": "12.0.0.0",
         "timestamp": "2026-12-08T17:23:40.523404+00:00",
