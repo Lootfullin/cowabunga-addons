@@ -9,6 +9,14 @@
     "imageUrl": "https://raw.githubusercontent.com/Lootfullin/cowabunga-jellyfin-companion/main/assets/cowabunga-logo.jpg",
     "versions": [
       {
+        "version": "1.5.10.0",
+        "changelog": "Dynamic qBittorrent stream roots for categories and default modes, canonical symlink hardening, Dolby Vision metadata for DV-only streams, library opt-in enforcement in TV artwork resolver, Kids playlist filtering, and Docker/Linux SMB discovery and UI polish.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/Lootfullin/cowabunga-jellyfin-companion/releases/download/v1.5.10/Cowabunga.Jellyfin.Companion_1.5.10_jellyfin-12.0.zip",
+        "checksum": "f9615acfd4399d857882e51f081072a8",
+        "timestamp": "2026-12-09T21:49:19Z"
+      },
+      {
         "version": "1.5.9.0",
         "changelog": "Switch default Custom Artwork CDN base URI to https://artwork.cowabunga.cc/.",
         "targetAbi": "12.0.0.0",
