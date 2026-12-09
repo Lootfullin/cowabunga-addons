@@ -9,6 +9,14 @@
     "imageUrl": "https://raw.githubusercontent.com/Lootfullin/cowabunga-jellyfin-companion/main/assets/cowabunga-logo.jpg",
     "versions": [
       {
+        "version": "1.5.8.0",
+        "changelog": "Pre-beta hardening: instant TV cache invalidation on user/config edits, full Kids parental-control parity across playback/music/episodes/collections/search, user-scoped playback SSE, and clean beta defaults.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/Lootfullin/cowabunga-jellyfin-companion/releases/download/v1.5.8/Cowabunga.Jellyfin.Companion_1.5.8_jellyfin-12.0.zip",
+        "checksum": "643f83d08b6738856bcc981f18be75e8",
+        "timestamp": "2026-12-09T17:19:39Z"
+      },
+      {
         "version": "1.5.7.0",
         "changelog": "Add full SQLite-sync metadata fields on TvSummaryItem (premiered, date_added, last_played, play_count, mpaa, studios, countries, tagline, sort_title, tvdb_id, full genres, BoxSet item_ids) and optional include_playback=false on /catalog/tracks.",
         "targetAbi": "12.0.0.0",
