@@ -9,6 +9,14 @@
     "imageUrl": "https://raw.githubusercontent.com/Lootfullin/cowabunga-jellyfin-companion/main/assets/cowabunga-logo.jpg",
     "versions": [
       {
+        "version": "1.5.9.0",
+        "changelog": "Switch default Custom Artwork CDN base URI to https://artwork.cowabunga.cc/.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/Lootfullin/cowabunga-jellyfin-companion/releases/download/v1.5.9/Cowabunga.Jellyfin.Companion_1.5.9_jellyfin-12.0.zip",
+        "checksum": "d33e51c1cec6bd5e904cbb8f603b98cb",
+        "timestamp": "2026-12-09T17:59:49Z"
+      },
+      {
         "version": "1.5.8.0",
         "changelog": "Pre-beta hardening: instant TV cache invalidation on user/config edits, full Kids parental-control parity across playback/music/episodes/collections/search, user-scoped playback SSE, and clean beta defaults.",
         "targetAbi": "12.0.0.0",
